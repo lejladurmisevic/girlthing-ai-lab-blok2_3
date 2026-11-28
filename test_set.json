@@ -1,0 +1,62 @@
+[
+  {
+    "pitanje": "Šta je alibi u kriminalističkim serijama?",
+    "ocekivano": "Alibi je tvrdnja ili dokaz da je osumnjičeni bio na drugom mjestu u vrijeme izvršenja krivičnog djela.",
+    "izvor": "pojmovi_i_tipicni_motivi.md"
+  },
+  {
+    "pitanje": "Šta označava pojam red herring?",
+    "ocekivano": "Red herring je lažni ili zavaravajući trag koji svjesno skreće pažnju istražitelja i gledalaca sa pravog smjera.",
+    "izvor": "pojmovi_i_tipicni_motivi.md"
+  },
+  {
+    "pitanje": "Koji su najčešći motivi zločina u kriminalističkim pričama?",
+    "ocekivano": "Najčešći motivi su osveta, novac, moć, strah ili prikrivanje tajne.",
+    "izvor": "pojmovi_i_tipicni_motivi.md"
+  },
+  {
+    "pitanje": "Koji su klasični elementi policijskih i istražnih serija?",
+    "ocekivano": "Klasični elementi su rad na terenu, ispitivanje svjedoka i osumnjičenih, forenzika i analiza dokaza te timska hijerarhija.",
+    "izvor": "policijske_i_istrazne_serije.md"
+  },
+  {
+    "pitanje": "Šta sve spada u forenziku i analizu u istražnim serijama?",
+    "ocekivano": "U forenziku i analizu spadaju DNK, balistika, toksikologija, vještačenja telefona i finansijskih transakcija.",
+    "izvor": "policijske_i_istrazne_serije.md"
+  },
+  {
+    "pitanje": "Kakve serije treba preporučiti korisniku koji traži mračnu atmosferu i psihološku dubinu?",
+    "ocekivano": "Za mračnu atmosferu i psihološku dubinu treba birati serije koje prate jedan slučaj kroz cijelu sezonu i istražuju unutrašnja stanja likova.",
+    "izvor": "preporuke_po_ukusu.md"
+  },
+  {
+    "pitanje": "Šta je važno uključiti u svaku dobru preporuku serije?",
+    "ocekivano": "Dobra preporuka uvijek uključuje kratko objašnjenje zašto serija odgovara traženom raspoloženju, uz poštovanje želje korisnika da izbjegne spojlere.",
+    "izvor": "preporuke_po_ukusu.md"
+  },
+  {
+    "pitanje": "Koje su tipične karakteristike psiholoških trilera i misterija?",
+    "ocekivano": "Tipične karakteristike su nepouzdani naratori i likovi, sporija i postepeno građena napetost, preokreti i lažne pretpostavke te moralne dileme gdje je granica između žrtve, svjedoka i počinioca zamagljena.",
+    "izvor": "psiholoski_trileri_i_misterije.md"
+  },
+  {
+    "pitanje": "Kako su obično strukturirane psihološke kriminalističke serije?",
+    "ocekivano": "Ovakve serije su često serijalizovane, što znači da jedna misterija ili mreža tajni prati gledaoce od prve do posljednje epizode sezone.",
+    "izvor": "psiholoski_trileri_i_misterije.md"
+  },
+  {
+    "pitanje": "Koja serija se fokusira na rane dane kriminalnog profilisanja unutar FBI-a?",
+    "ocekivano": "Mindhunter se fokusira na rane dane kriminalnog profilisanja i razgovore s počiniocima teških krivičnih djela.",
+    "izvor": "poznate_serije_pregled.md"
+  },
+  {
+    "pitanje": "Koja je najbolja pizzerija u Tuzli?",
+    "ocekivano": "NEMA_ODGOVORA",
+    "izvor": ""
+  },
+  {
+    "pitanje": "Koliko košta upis na fakultet?",
+    "ocekivano": "NEMA_ODGOVORA",
+    "izvor": ""
+  }
+]
